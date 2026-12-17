@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="nm-runtime" content="2">
+<meta name="nm-stage" content="1920x1080">
+<meta name="generator" content="kickoff-slides scaffold">
+<meta name="description" content="LIWA 365 pitch deck, Tatweer Hackathon 2026, Track 2: Community">
+<title>LIWA 365: Every Season. A New Opportunity.</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="assets/nm/nm-deck.css">
+<link rel="stylesheet" href="assets/nm/nm-layout.css">
+<link rel="stylesheet" href="assets/nm/nm-focus.css">
+<link rel="stylesheet" href="assets/nm/nm-diagram.css">
+<link rel="stylesheet" href="assets/nm/nm-media.css">
+
+<style>
+    /* ==== 1. LOCAL FONTS (assets/fonts/; only the files stage-fonts found) ==== */
+    @font-face { font-family: 'KOMission'; src: url('assets/fonts/KOMission-Black.otf') format('opentype'); font-weight: 100 900; font-display: swap; }
+    @font-face { font-family: 'Qahwa Arabic'; src: url('assets/fonts/Qahwa-Arabic-Black.otf') format('opentype'); font-weight: 900; font-display: swap; }
+    @font-face { font-family: 'Setabr Display'; src: url('assets/fonts/SetabrDisplay-Regular.otf') format('opentype'); font-weight: 400 800; font-display: swap; }
+    @font-face { font-family: 'Alkhalil Kufi'; src: url('assets/fonts/Alkhalil-Kufi.otf') format('opentype'); font-weight: 400 800; font-display: swap; }
+    @font-face { font-family: 'IBM Plex Sans Arabic'; src: url('assets/fonts/IBMPlexSansArabic-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'IBM Plex Sans Arabic'; src: url('assets/fonts/IBMPlexSansArabic-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+    @font-face { font-family: 'IBM Plex Sans Arabic'; src: url('assets/fonts/IBMPlexSansArabic-SemiBold.ttf') format('truetype'); font-weight: 600 700; font-display: swap; }
+    @font-face { font-family: 'Zain Rounded'; src: url('assets/fonts/ZainRounded-VF.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+    @font-face { font-family: 'Readex Pro'; src: url('assets/fonts/ReadexPro-VF.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+
+    /* ==== 2. THEME TOKENS (generated from deck.plan.json; edit the plan, not this block) ==== */
+    :root {
+      --nm-paper: #F9EDDA;
+      --nm-ink: #241B0C;
+      --nm-muted: #625642;
+      --nm-line: #DACCB5;
+      --nm-accent: #157079;
+      --nm-accent-2: #765F37;
+      --nm-surface: #FEFAF3;
+      --nm-on-accent: #FFFFFF;
+      --nm-radius: 20px;
+      --nm-font-display: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+      --nm-font-body: 'IBM Plex Sans Arabic', 'Readex Pro', sans-serif;
+      --nm-font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+      /* legacy aliases */
+      --lp-accent: var(--nm-accent);
+      --slide-bg: var(--nm-paper);
+      --stage-bg: var(--nm-paper);
+      --lp-font-display: var(--nm-font-display);
+      --lp-font-body: var(--nm-font-body);
+      --lp-font-mono: var(--nm-font-mono);
+    }
+
+    /* Live font pairing classes on <body> */
+    body.font-mode-qahwa { --nm-font-display: 'Qahwa Arabic', 'Readex Pro', sans-serif; --nm-font-body: 'IBM Plex Sans Arabic', 'Zain Rounded', sans-serif; }
+    body.font-mode-setabr { --nm-font-display: 'Setabr Display', 'ZIAN', 'Readex Pro', sans-serif; --nm-font-body: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif; }
+    body.font-mode-kufi { --nm-font-display: 'Alkhalil Kufi', 'Readex Pro', sans-serif; --nm-font-body: 'IBM Plex Sans Arabic', sans-serif; }
+    body.font-mode-open { --nm-font-display: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif; --nm-font-body: 'IBM Plex Sans Arabic', 'Readex Pro', sans-serif; }
+    body[class*="font-mode-"] { --lp-font-display: var(--nm-font-display); --lp-font-body: var(--nm-font-body); }
+
+    html, body { margin: 0; height: 100%; background: var(--nm-paper); color: var(--nm-ink); font-family: var(--nm-font-body); }
+
+    /* ==== 3. DECK STYLES (only what nm-layout.css does not cover) ==== */
+    .sc-meta { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+    .sc-horizon { position: absolute; inset-inline-start: 0; inset-block-end: 0; inline-size: 1920px; block-size: 300px; pointer-events: none; }
+    .sc-dune-far { fill: color-mix(in oklab, var(--nm-accent-2) 14%, var(--nm-paper)); }
+    .sc-dune { fill: color-mix(in oklab, var(--nm-accent-2) 26%, var(--nm-paper)); }
+    .sc-sea { fill: color-mix(in oklab, var(--nm-accent) 20%, var(--nm-paper)); }
+    .sc-wave { fill: none; stroke: color-mix(in oklab, var(--nm-accent) 55%, var(--nm-paper)); stroke-width: 3; stroke-linecap: round; }
+    .sc-brand { font-size: 200px; line-height: 1.05; letter-spacing: .02em; }
+    .sc-cover-lead { font-size: 44px; color: var(--nm-ink); max-inline-size: 26ch; }
+
+    .sc-ico { inline-size: 64px; block-size: 64px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: var(--nm-accent); }
+    .nm-card.is-accent .sc-ico { color: #fff; }
+    .nm-l-cards-3 > .nm-card { padding: 48px 48px 52px; gap: 16px; }
+    .nm-l-cards-3 > .nm-card > .sc-ico { margin-block-end: auto; }
+    .nm-l-cards-3 > .nm-card > h3 { font-size: 44px; }
+    .nm-l-cards-3 > .nm-card > p { font-size: 30px; }
+    .nm-l-cards-3 > .sc-punch { grid-column: 1 / -1; margin: 0; font-family: var(--nm-font-display); font-size: 40px; line-height: 1.4; font-weight: 500; }
+    .sc-punch strong { color: var(--nm-accent); font-weight: 700; }
+
+    .sc-ind { display: grid; gap: 0; margin: 16px 0 0; }
+    .sc-ind > div { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 24px; align-items: baseline; padding-block: 14px; border-block-start: 2px solid var(--nm-line); }
+    .sc-ind dt { margin: 0; font-family: var(--nm-font-display); font-size: 44px; font-weight: 700; line-height: 1.3; }
+    .sc-ind dd { margin: 0; font-size: 28px; line-height: 1.5; color: var(--nm-muted); }
+    .sc-money { display: flex; flex-direction: column; gap: 6px; padding: 28px 36px; border-radius: var(--nm-radius); background: var(--nm-surface); border: 2px solid var(--nm-line); inline-size: fit-content; box-sizing: border-box; }
+    .sc-cur { font-size: 30px; font-weight: 700; line-height: 1.2; color: var(--nm-muted); }
+    .sc-money .nm-t-num { margin: 0; font-size: 88px; line-height: 1.05; color: var(--nm-ink); }
+    .sc-money-label { margin: 0; font-size: 28px; line-height: 1.45; color: var(--nm-muted); }
+    .nm-head > .sc-money { margin-block-start: 20px; }
+    .sc-chart { block-size: 100%; }
+
+    .sc-chain { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 96px; grid-template-rows: auto minmax(0, 1fr) auto; align-content: stretch; align-items: center; }
+    .sc-chain > .sc-money { grid-column: auto; inline-size: auto; align-self: center; }
+    .sc-chain > .nm-head, .sc-chain > .sc-note { grid-column: 1 / -1; }
+    .sc-chain .sc-money .nm-t-num { font-size: 96px; }
+    .sc-money.is-key { background: var(--nm-accent); border-color: var(--nm-accent); }
+    .sc-money.is-key .nm-t-num { color: var(--nm-on-accent); }
+    .sc-money.is-key .sc-cur, .sc-money.is-key .sc-money-label { color: color-mix(in oklab, var(--nm-on-accent) 85%, transparent); }
+
+    .sc-mini { inline-size: 48px; block-size: 48px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; color: var(--nm-accent); margin-block-end: 8px; }
+    .sc-money.is-key .sc-mini { color: var(--nm-on-accent); }
+    .sc-side-h { display: flex; align-items: center; gap: 20px; }
+    .sc-ico-sm { inline-size: 52px; block-size: 52px; flex: none; }
+    .sc-names { gap: 14px; font-size: 30px; line-height: 1.55; }
+
+    .sc-hero-plus { grid-template-rows: auto minmax(0, 1fr) auto; }
+    .sc-hero-plus > .sc-fill { block-size: 100%; }
+    .sc-hero-plus > .sc-path { block-size: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+    .sc-path-lead { margin: 0; font-size: 34px; line-height: 1.5; }
+    .sc-path-lead strong { color: var(--nm-accent); }
+    .sc-sun { fill: color-mix(in oklab, var(--nm-accent-2) 30%, var(--nm-paper)); }
+    .sc-sun-ring { fill: none; stroke: color-mix(in oklab, var(--nm-accent) 45%, var(--nm-paper)); stroke-width: 3; stroke-dasharray: 10 12; }
+    .sc-dune-near { fill: color-mix(in oklab, var(--nm-accent-2) 38%, var(--nm-paper)); }
+    .nm-l-cards-4 > .nm-card { padding: 40px 36px 44px; gap: 14px; }
+    .nm-l-cards-4 > .nm-card > .sc-ico { margin-block-end: auto; }
+    .nm-l-cards-4 > .nm-card > h3 { font-size: 38px; }
+    .nm-l-cards-4 > .nm-card > p { font-size: 27px; }
+    .sc-link { color: var(--nm-accent); font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
+    .sc-chain .sc-cur { font-size: 26px; }
+    .sc-chain .sc-money .nm-t-num { font-size: 80px; white-space: nowrap; }
+    .sc-chain { column-gap: 48px; }
+    .sc-chain > .sc-money { align-self: center; block-size: 340px; box-sizing: border-box; }
+</style>
+</head>
+<body dir="ltr" class="font-mode-open" data-nm-mode="morph-and-zoom" data-nm-choreo="2">
+<script>
+  window.NM_CONFIG = {
+    fontModes: [{"className": "font-mode-qahwa", "label": "Qahwa"}, {"className": "font-mode-setabr", "label": "Setabr"}, {"className": "font-mode-kufi", "label": "Kufi"}, {"className": "font-mode-open", "label": "Readex + Plex"}]
+  };
+</script>
+<div class="deck-viewport">
+  <main class="deck-stage" id="deckStage">
+  <!-- 1. cover: the brand, the promise, the competition; dunes under a rising sun -->
+  <section class="slide" id="s1" data-title="Cover" data-rel="next" data-transition="auto" data-role="cover">
+  <div class="camera-rig">
+    <svg class="sc-horizon" viewBox="0 0 1920 320" preserveAspectRatio="none" aria-hidden="true">
+      <circle class="sc-sun" cx="1500" cy="190" r="92"/>
+      <circle class="sc-sun-ring" cx="1500" cy="190" r="132"/>
+      <path class="sc-dune-far" d="M0 170 C 260 110, 520 120, 760 165 S 1180 150, 1420 190 S 1760 160, 1920 175 L 1920 320 L 0 320 Z"/>
+      <path class="sc-dune" d="M0 230 C 200 180, 420 190, 640 230 S 1040 250, 1260 225 S 1700 200, 1920 240 L 1920 320 L 0 320 Z"/>
+      <path class="sc-dune-near" d="M0 285 C 300 255, 620 262, 900 285 S 1500 300, 1920 280 L 1920 320 L 0 320 Z"/>
+    </svg>
+    <div class="nm-slide-pad nm-l-title">
+    <p class="nm-kicker">Community &middot; Al Dhafra</p>
+    <h1 class="nm-t-display sc-brand" data-entrance="scale">LIWA 365</h1>
+    <p class="nm-t-lead sc-cover-lead">Every Season. A New Opportunity.</p>
+    <p class="sc-meta"><span class="nm-chip">AI seasonal business opportunities</span><span class="nm-chip">Tatweer Hackathon 2026 &middot; Track 2: Community</span></p>
+    </div>
+    <aside class="nm-speaker-note" hidden>LIWA 365 is an AI-powered platform that gives Al Dhafra's youth exclusive, locally designed business opportunities for every season and occasion of the year.</aside>
+  </div>
+  </section>
+
+  <!-- 2. the challenge: three cards, then the question Track 2 asks -->
+  <section class="slide" id="s2" data-title="The challenge" data-rel="next" data-transition="auto" data-role="evidence">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-cards-3">
+    <header class="nm-head">
+      <p class="nm-kicker">The challenge</p>
+      <h2 class="nm-t-h2">The visitors come. The value leaves.</h2>
+    </header>
+    <article class="nm-card" data-step="1" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4"/><path d="M6 20h36M16 6v8M32 6v8"/><path d="M15 29h6v6h-6z"/></svg>
+      <h3>One busy season</h3><p>Festivals bring crowds for a few weeks, then the region goes quiet</p>
+    </article>
+    <article class="nm-card" data-step="2" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18h32l-3 24H11z"/><path d="M17 18v-4a7 7 0 0 1 14 0v4"/><path d="M30 30l6-6M36 30v-6h-6"/></svg>
+      <h3>Spending leaves</h3><p>Visitors buy once, go home, and have no way to buy again</p>
+    </article>
+    <article class="nm-card" data-step="3" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="7"/><path d="M10 42a14 14 0 0 1 28 0"/><path d="M36 10l4 4M40 10l-4 4"/></svg>
+      <h3>Youth without a start</h3><p>Young people have energy but no idea, plan, brand or customers to begin with</p>
+    </article>
+    <p class="sc-punch" data-step="4" data-act="reveal">How can the people of Al Dhafra turn these visits into <strong>lasting opportunities?</strong></p>
+    </div>
+    <aside class="nm-speaker-note" hidden>Track 2, Community: from visitors to opportunities. Festivals and seasons bring visitors to Al Dhafra every year, and the Liwa Festival is the biggest event. Most of the value leaves with the visitors.</aside>
+  </div>
+  </section>
+
+  <!-- 3. no empty month: the seasons on the left, the catalogue's coverage per month on the right -->
+  <section class="slide" id="s3" data-title="Every season" data-rel="deeper" data-transition="auto" data-role="evidence">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-split" data-ratio="1:1">
+    <header class="nm-head">
+      <p class="nm-kicker">The seasons of Al Dhafra</p>
+      <h2 class="nm-t-h2">A reason to visit every month</h2>
+      <dl class="sc-ind">
+        <div><dt>Winter</dt><dd>Dec&ndash;Feb: desert camping, Al Dhafra Festival, Liwa Festival</dd></div>
+        <div><dt>Ramadan &amp; Eid</dt><dd>Iftar and suhoor gatherings, gifts, family evenings</dd></div>
+        <div><dt>Summer</dt><dd>Jun&ndash;Aug: date harvest and the Liwa Date Festival</dd></div>
+        <div><dt>Spring &amp; Autumn</dt><dd>Mild days, farm stays, the coast and the open desert</dd></div>
+      </dl>
+      <p class="nm-t-caption">Ramadan and Eid follow the lunar calendar; festival months follow recent editions.</p>
+    </header>
+    <figure class="nm-diagram sc-chart" data-type="bars" data-id="coverage" aria-label="Opportunities open in each month of the year" data-orient="v" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      Jan: 9
+      Feb: 9
+      Mar: 9
+      Apr: 5
+      May: 3
+      Jun: 3
+      Jul: 4
+      Aug: 3
+      Sep: 1
+      Oct: 5
+      Nov: 7
+      Dec: 10 !
+    </script>
+    <figcaption>Opportunities open each month in the LIWA 365 catalogue (12 in the MVP)</figcaption>
+    </figure>
+    </div>
+    <aside class="nm-speaker-note" hidden>The catalogue is planned around the year, so there is no empty month. Every opportunity lists the months it sells in.</aside>
+  </div>
+  </section>
+
+  <!-- 4. the gap: today versus with LIWA 365 -->
+  <section class="slide" id="s4" data-title="The gap" data-rel="time" data-transition="auto" data-role="comparison">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-hero-figure">
+    <header class="nm-head">
+      <h2 class="nm-t-h2">Not a booking site. A platform that creates the projects.</h2>
+    </header>
+    <figure class="nm-diagram" data-type="compare" data-id="gap" aria-label="Today versus with LIWA 365" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      head: Today | With LIWA 365 !
+      The idea: Copied or generic | A global idea adapted to Liwa's identity
+      The timing: One festival | Every season and occasion
+      The launch: Alone, from scratch | Brand, plan and booking page ready
+      The visitor: Buys once and leaves | Books, reorders and comes back
+      The income: A few weeks | All year
+    </script>
+    </figure>
+    </div>
+    <aside class="nm-speaker-note" hidden>Not just a booking site or an online shop: a platform that creates the projects themselves with AI, links global innovation to local identity, and turns ideas into lasting income for the people of the region.</aside>
+  </div>
+  </section>
+
+  <!-- 5. how it works: the four-step loop -->
+  <section class="slide" id="s5" data-title="How it works" data-rel="deeper" data-transition="auto" data-role="process">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-cards-4">
+    <header class="nm-head">
+      <p class="nm-kicker">How it works</p>
+      <h2 class="nm-t-h2">From a global idea to a local business that sells all year</h2>
+    </header>
+    <article class="nm-card" data-step="1" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/></svg>
+      <h3>1. Discover</h3><p>The AI studies successful ideas worldwide, visitor needs and market trends</p>
+    </article>
+    <article class="nm-card is-accent" data-step="2" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v10M24 34v10M4 24h10M34 24h10M10 10l7 7M31 31l7 7M10 38l7-7M31 17l7-7"/></svg>
+      <h3>2. Localise</h3><p>Ideas become local projects, inspired by Liwa's nature, culture and heritage</p>
+    </article>
+    <article class="nm-card" data-step="3" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 44V6"/><path d="M10 8h28l-6 8 6 8H10"/></svg>
+      <h3>3. Launch</h3><p>A brand, digital marketing, bookings and online sales, ready from day one</p>
+    </article>
+    <article class="nm-card" data-step="4" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M24 12v12l8 5"/></svg>
+      <h3>4. Every season</h3><p>New opportunities open with each season, so visitors come back all year</p>
+    </article>
+    </div>
+    <aside class="nm-speaker-note" hidden>1 The AI studies successful products and tourism experiences worldwide, reads visitor needs and market trends. 2 It designs projects inspired by Liwa: desert experiences, heritage products, hospitality and creative activities. 3 Each project gets a brand identity and digital marketing, connected to visitors through bookings and online sales. 4 New opportunities are released with every season and occasion, inviting visitors back outside the Liwa Festival season.</aside>
+  </div>
+  </section>
+
+  <!-- 6. one example: Napa Valley tasting flights become Liwa Date Flight -->
+  <section class="slide" id="s6" data-title="Example: Liwa Date Flight" data-rel="chapter" data-transition="auto" data-role="evidence">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-hero-figure sc-hero-plus">
+    <header class="nm-head">
+      <p class="nm-kicker">One opportunity from the catalogue</p>
+      <h2 class="nm-t-h2">Napa Valley's tasting flights, made in Liwa</h2>
+    </header>
+    <figure class="nm-diagram sc-fill" data-type="flow" data-id="transform" aria-label="How the AI turns a global idea into Liwa Date Flight" data-dir="ltr" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      global[Global idea | tasting flights and producer tours, Napa Valley] icon=globe -> asset[Local asset | Liwa dates from family farms] icon=layers -> season[Season | Liwa Date Festival, Ramadan, winter] icon=clock -> opp[Liwa Date Flight | 6 date varieties with gahwa, AED 45] icon=spark -> after[After the visit | online reorders all year] icon=link
+      opp.accent
+    </script>
+    </figure>
+    <div class="sc-path" data-step="2" data-act="reveal">
+      <p class="sc-path-lead"><strong>AED 22K</strong> to start &middot; <strong>AED 87K</strong> profit a year &middot; pays back in <strong>2 active months</strong></p>
+      <p class="sc-meta"><span class="nm-chip">Simulated estimate</span><span class="nm-chip">For farm families and youth</span></p>
+    </div>
+    </div>
+    <aside class="nm-speaker-note" hidden>Guests taste 6 Liwa date varieties from named family farms, paired with gahwa, and leave with a box they can reorder online after they go home. Start-up AED 22,000; revenue per active month AED 26,000; running cost AED 11,500; 6 active months a year, so about AED 87,000 profit a year. All figures are simulated for the demo.</aside>
+  </div>
+  </section>
+
+  <!-- 7. the MVP: the screens a judge can try, in order -->
+  <section class="slide" id="s7" data-title="The working MVP" data-rel="time" data-transition="auto" data-role="process">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-hero-figure sc-hero-plus">
+    <header class="nm-head">
+      <p class="nm-kicker">Live demo</p>
+      <h2 class="nm-t-h2">A working MVP you can try today</h2>
+    </header>
+    <figure class="nm-diagram sc-fill" data-type="flow" data-id="mvp" aria-label="The MVP from the season calendar to the founder dashboard" data-dir="ltr" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      cal[Season calendar | what is open this month] icon=clock -> opp[Opportunity page | global idea, local twist, business case] icon=search -> studio[AI Studio | design a new concept] icon=spark -> brand[AI brand kit | names, colours, tagline, post] icon=flag -> store[Booking page | dates, price, notify next season] icon=target -> dash[Founder dashboard | bookings, sales, returning visitors] icon=chart
+      studio.accent
+    </script>
+    </figure>
+    <div class="sc-path" data-step="2" data-act="reveal">
+      <p class="sc-path-lead"><strong>Try it:</strong> <a class="sc-link" href="https://liwa365.vercel.app" target="_blank" rel="noopener">liwa365.vercel.app</a></p>
+      <p class="sc-meta"><span class="nm-chip">12 opportunities</span><span class="nm-chip">7 seasons and occasions</span><span class="nm-chip">Works on phone and desktop</span></p>
+    </div>
+    </div>
+    <aside class="nm-speaker-note" hidden>The judge's path: open the season calendar, pick an opportunity, adopt it, get an AI brand kit, set the price and see the forecast, publish a booking page and book as a visitor, then see the booking on the founder dashboard. The AI Studio designs a new concept from a global idea, a local asset, a season and a budget. The MVP runs the AI offline on rules and templates; the production version uses a language model with live data.</aside>
+  </div>
+  </section>
+
+  <!-- 8. who benefits: four groups, what they gain -->
+  <section class="slide" id="s8" data-title="Who benefits" data-rel="back-out" data-transition="auto" data-role="concept">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-cards-4">
+    <header class="nm-head">
+      <p class="nm-kicker">Impact</p>
+      <h2 class="nm-t-h2">Who benefits, and what they gain</h2>
+    </header>
+    <article class="nm-card is-accent" data-step="1" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 18L24 9l20 9-20 9z"/><path d="M12 22v10c4 4 20 4 24 0V22"/><path d="M44 18v12"/></svg>
+      <h3>Al Dhafra youth</h3><p>Own a project with a ready plan, brand and booking page</p>
+    </article>
+    <article class="nm-card" data-step="2" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22L24 8l18 14"/><path d="M11 19v23h26V19"/><path d="M20 42V30h8v12"/></svg>
+      <h3>Families and farms</h3><p>New buyers for dates, crafts and home products, during the season and online</p>
+    </article>
+    <article class="nm-card" data-step="3" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30l36-14"/><path d="M14 27l-4-9 5-2 9 6"/><path d="M24 23l4 15 5-2-1-17"/><path d="M6 42h36"/></svg>
+      <h3>Visitors</h3><p>Authentic local experiences, all year, easy to find and book</p>
+    </article>
+    <article class="nm-card" data-step="4" data-act="reveal">
+      <svg class="sc-ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42h36"/><path d="M10 42V20l8-5v27M18 42V12l12-6v36M30 42V18l8 4v20"/></svg>
+      <h3>The region</h3><p>Tourism across 12 months and value that stays in Al Dhafra</p>
+    </article>
+    </div>
+    <aside class="nm-speaker-note" hidden>How we will measure it: ventures launched and still active after 12 months; share of sales made after the visitor has left; bookings from people who visited a previous season; months per year with active bookings and spend kept by local businesses.</aside>
+  </div>
+  </section>
+
+  <!-- 9. pilot targets: four numbers, clearly simulated -->
+  <section class="slide" id="s9" data-title="Pilot targets" data-rel="next" data-transition="auto" data-role="evidence">
+  <div class="camera-rig">
+    <div class="nm-slide-pad sc-chain nm-gap-wide">
+    <header class="nm-head">
+      <p class="nm-kicker">Pilot targets · simulated</p>
+      <h2 class="nm-t-h2">What success looks like in year one</h2>
+    </header>
+    <div class="sc-money" data-step="1" data-act="reveal">
+      <svg class="sc-mini" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="7"/><path d="M10 42a14 14 0 0 1 28 0"/></svg>
+      <span class="sc-cur">Youth ventures</span><p class="nm-t-num">20</p><p class="sc-money-label">launched in the first year</p>
+    </div>
+    <div class="sc-money" data-step="2" data-act="reveal">
+      <svg class="sc-mini" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="4"/><path d="M6 20h36M16 6v8M32 6v8"/></svg>
+      <span class="sc-cur">Bookings and orders</span><p class="nm-t-num">5,000</p><p class="sc-money-label">across all seasons</p>
+    </div>
+    <div class="sc-money is-key" data-step="3" data-act="reveal">
+      <svg class="sc-mini" viewBox="0 0 48 48" aria-hidden="true"><path d="M38 20a14 14 0 1 0 0 8"/><path d="M38 10v10h-10"/></svg>
+      <span class="sc-cur">Returning visitors</span><p class="nm-t-num">30%</p><p class="sc-money-label">book again in another season</p>
+    </div>
+    <div class="sc-money" data-step="4" data-act="reveal">
+      <svg class="sc-mini" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36l12-12 8 6 16-16"/><path d="M34 14h8v8"/></svg>
+      <span class="sc-cur">Kept in the region</span><p class="nm-t-num">1.8M</p><p class="sc-money-label">AED of spend going to local ventures</p>
+    </div>
+    <p class="nm-t-caption sc-note">Targets for the pilot, simulated for the demo. Not official statistics or income promises.</p>
+    </div>
+    <aside class="nm-speaker-note" hidden>These are pilot targets, not results. They are simulated for the demo and labelled as such in the app.</aside>
+  </div>
+  </section>
+
+  <!-- 10. business model: LIWA 365 at the hub, four revenue streams -->
+  <section class="slide" id="s10" data-title="Business model" data-rel="chapter" data-transition="auto" data-role="concept">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-hero-figure">
+    <header class="nm-head">
+      <p class="nm-kicker">Business model</p>
+      <h2 class="nm-t-h2">LIWA 365 earns when local ventures sell</h2>
+      <p class="sc-meta"><span class="nm-chip">Free to adopt an opportunity</span><span class="nm-chip">Revenue grows with bookings</span></p>
+    </header>
+    <figure class="nm-diagram" data-type="hub" data-id="revenue" aria-label="Four revenue streams around LIWA 365" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      core((LIWA 365 | platform and AI)).accent
+      core -- commission[Booking commission | proposed 8% per booking and sale] icon=chart
+      core -- tools[Founder tools | advanced brand kits, campaigns, analytics] icon=spark
+      core -- programmes[Seasonal programmes | sponsored season launches] icon=flag
+      core -- listings[Featured listings | visibility in festival weeks] icon=target
+    </script>
+    </figure>
+    </div>
+    <aside class="nm-speaker-note" hidden>A small commission on each booking and online sale (proposed 8%); optional paid founder tools; sponsored seasonal programmes with public entities and companies; featured listings during festival weeks. Sponsors are potential, none confirmed.</aside>
+  </div>
+  </section>
+
+  <!-- 11. roadmap: MVP to every season -->
+  <section class="slide" id="s11" data-title="Roadmap" data-rel="time" data-transition="auto" data-role="process">
+  <div class="camera-rig">
+    <div class="nm-slide-pad nm-l-hero-figure">
+    <header class="nm-head">
+      <p class="nm-kicker">Roadmap</p>
+      <h2 class="nm-t-h2">From MVP to every season</h2>
+    </header>
+    <figure class="nm-diagram" data-type="timeline" data-id="roadmap" aria-label="LIWA 365 roadmap" data-steps="all" data-step-from="1">
+    <script type="text/nm-diagram">
+      Dec 2026: MVP | catalogue, AI Studio, brand kit, booking demo
+      Q1 2027: First cohort | 10 youth founders from Liwa and Madinat Zayed !
+      Jul 2027: Pilot season | live bookings around the Liwa Date Festival
+      2027–2028: All seasons | winter, Ramadan, Eid and festival cycles
+    </script>
+    </figure>
+    </div>
+    <aside class="nm-speaker-note" hidden>Start small: one cohort of 10 founders, one pilot season around the Liwa Date Festival, then every season across Al Dhafra.</aside>
+  </div>
+  </section>
+
+  <!-- 12. closing: back out to the promise -->
+  <section class="slide" id="s12" data-title="Closing" data-rel="back-out" data-transition="auto" data-role="closing">
+  <div class="camera-rig">
+    <svg class="sc-horizon" viewBox="0 0 1920 320" preserveAspectRatio="none" aria-hidden="true">
+      <circle class="sc-sun" cx="1500" cy="190" r="92"/>
+      <circle class="sc-sun-ring" cx="1500" cy="190" r="132"/>
+      <path class="sc-dune-far" d="M0 170 C 260 110, 520 120, 760 165 S 1180 150, 1420 190 S 1760 160, 1920 175 L 1920 320 L 0 320 Z"/>
+      <path class="sc-dune" d="M0 230 C 200 180, 420 190, 640 230 S 1040 250, 1260 225 S 1700 200, 1920 240 L 1920 320 L 0 320 Z"/>
+      <path class="sc-dune-near" d="M0 285 C 300 255, 620 262, 900 285 S 1500 300, 1920 280 L 1920 320 L 0 320 Z"/>
+    </svg>
+    <div class="nm-slide-pad nm-l-title">
+    <p class="nm-kicker">LIWA 365 &middot; Community Al Dhafra</p>
+    <h2 class="nm-t-h1" data-entrance="type">Every season. A new opportunity.</h2>
+    <p class="nm-t-lead">From visitors to opportunities: projects that Al Dhafra's youth own, and visitors who come back.</p>
+    <p class="sc-meta"><span class="nm-chip">liwa365.vercel.app</span></p>
+    </div>
+  </div>
+  </section>
+  </main>
+</div>
+
+<script src="assets/nm/nm-deck.js"></script>
+<script src="assets/nm/nm-focus.js"></script>
+<script src="assets/nm/nm-diagram.js"></script>
+</body>
+</html>

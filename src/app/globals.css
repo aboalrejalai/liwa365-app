@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@theme {
+  /* Sea / navy */
+  --color-ink: #0a1a28;
+  --color-navy: #0f2638;
+  --color-navy-2: #153349;
+  --color-sea: #0e5a66;
+  --color-sea-2: #11707c;
+  --color-teal: #13958f;
+  --color-teal-soft: #ddf3f1;
+  /* Sand neutrals */
+  --color-sand-50: #fbf8f2;
+  --color-sand-100: #f5efe3;
+  --color-sand-200: #ebe1cd;
+  --color-sand-300: #d9c9a8;
+  --color-sand-500: #a48d63;
+  --color-sand-700: #6e5c3d;
+  /* Signals */
+  --color-palm: #3a8a4f;
+  --color-palm-soft: #e3f1e5;
+  --color-amber: #d98a12;
+  --color-amber-soft: #fcf0da;
+  --color-risk: #c8402f;
+  --color-risk-soft: #fbe7e3;
+  /* Season accents */
+  --color-night: #3e3585;
+  --color-night-soft: #e8e5f6;
+  --color-date: #b5612c;
+  /* Text */
+  --color-muted: #5b6b78;
+
+  --animate-fade-up: fade-up 0.5s ease-out both;
+
+  @keyframes fade-up {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+body {
+  background: var(--color-sand-50);
+  color: var(--color-ink);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dotted texture for hero / dark cards */
+.bg-grid-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none !important;
+  }
+}
+
+/* ---------- Print ---------- */
+@page {
+  size: A4;
+  margin: 12mm;
+}
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* Thin scrollbar for horizontal chip rows */
+.scroll-row {
+  scrollbar-width: none;
+}
+.scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, #ebe1cd 25%, #f5efe3 50%, #ebe1cd 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s linear infinite;
+}
